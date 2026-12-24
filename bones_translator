@@ -13,7 +13,7 @@ BONES = {
     "手骨": "carpal"
 }
 
-lines = sys.strin.read()
+lines = sys.stdin.read()
 
 sorted_keys = sorted(BONES.keys(), key=len, reverse=True)
 
