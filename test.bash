@@ -15,7 +15,7 @@ out=$(echo "大腿骨" | ./bones_translator)
 [ "${out}" = "femur" ] || ng "$LINENO"
 
 out=$(echo "中手骨" | ./bones_translator)
-[ "${out}" "metacarpal" ] || ng "$LINENO"
+[ "${out}" = "metacarpal" ] || ng "$LINENO"
 
 out=$(printf "大腿骨\n大腿骨\n" | ./bones_translator --count)
 [ "$?" = 0 ] || ng "$LINENO"
