@@ -37,8 +37,7 @@ femur 2
 ## 参考文献
 
 * 骨の名前と英名の対応表を制作するにあたり、以下のページを参照しました。
- * [人間の骨の一覧 - Wikipedia]
- * (https://ja.wikipedia.org/wiki/%E4%BA%BA%E9%96%93%E3%81%AE%E9%AA%A8%E3%81%AE%E4%B8%80%E8%A6%A7)
+ * [人間の骨の一覧 - Wikipedia](https://ja.wikipedia.org/wiki/%E4%BA%BA%E9%96%93%E3%81%AE%E9%AA%A8%E3%81%AE%E4%B8%80%E8%A6%A7)
 
 # 著作権とLICENSEについて
 - このソフトウェアパッケージは、3条項BSDライセンスの下、再頒布および使用が許可されます。
