@@ -27,6 +27,9 @@ else:
 
 
 lines = sys.stdin.read()
+if not lines.strip():
+    print("エラー: 入力が空です", file=sys.stderr)
+    sys.exit(1)
 
 sorted_keys = sorted(BONES.keys(), key=len, reverse=True)
 
