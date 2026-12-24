@@ -58,7 +58,7 @@ BONES = {
     "有頭骨": "skull with head",
     "有鈎骨": "hamate bone",
     "中手骨": "metacarpal",
-    "手骨": "carpal"
+    "手骨": "carpal",
     "指骨": "phalanx bones",
     "基節骨": "proximal phalanges",
     "中節骨": "intermediate phalanges",
@@ -82,7 +82,7 @@ BONES = {
     "中間楔状骨": "coneiforme intermedium bone",
     "外側楔状骨": "cuneiforme laterale bone",
     "立方骨": "cuboideum bone",
-    "中足骨": "metatarsal bone"
+    "中足骨": "metatarsal bone",
 }
 
 
