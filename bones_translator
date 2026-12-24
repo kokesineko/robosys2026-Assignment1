@@ -39,6 +39,7 @@ BONES = {
     "尾椎": "coccyx",
     "胸骨": "sternum",
     "肋骨": "rib",
+    "上肢の骨": "upper limb"
     "肩甲骨": "shoulder blade",
     "鎖骨": "clavicle",
     "上腕骨": "humerus",
@@ -62,8 +63,28 @@ BONES = {
     "基節骨": "proximal phalanges",
     "中節骨": "intermediate phalanges",
     "末節骨": "distal phalanges",
+    "下肢の骨": "lower limb",
+    "骨盤": "pelvis",
+    "坐骨": "ischium",
+    "腸骨": "ilium",
+    "恥骨": "pubis",
     "大腿骨":"femur",
+    "膝蓋骨": "patella",
+    "下腿骨": "shinbone",
+    "脛骨": "tibia",
+    "腓骨": "fibula",
+    "近位足根骨": "proximal tarsal bones",
+    "遠位足根骨": "distal tarsal bones",
+    "足根骨": "tarsal bones",
+    "距骨": "talus bone",
+    "踵骨": "calcaneus bone",
+    "内側楔状骨": "cuneifome mediale bone",
+    "中間楔状骨": "coneiforme intermedium bone",
+    "外側楔状骨": "cuneiforme laterale bone",
+    "立方骨": "cuboideum bone",
+    "中足骨": "metatarsal bone",
 }
+
 
 args = sys.argv[1:]
 count_mode = False
