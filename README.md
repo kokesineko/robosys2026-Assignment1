@@ -2,14 +2,15 @@
 - このリポジトリはロボットシステム学の課題で制作したリポジトリです。
 
 # bones_translatorコマンド
-![test](https://github.com/kokesineko/robosys2026-Assignment1/blob/main/bones_translator)
+![test](https://github.com/kokesineko/robosys2026-Assignment1/actions/workflows/test.yml/badge.svg)
 
 - このコマンドは標準入力から読み込んだ日本語のテキストやテキストファイルに含まれる骨の和名を英名に変換し出力するコマンドです。
 - '--count'オプションをつけると各骨の出現回数を出力します。
 
 ## インストールについて
 ```bash
-\\(git clone [suspicious link removed]\\) cd robosys2026-Assignment1
+\\(git clone https://github.com/kokesineko/robosys2026-Assignment1\\)
+\\cd robosys2026-Assignment1
 ```
 
 ## 使い方
