@@ -1,6 +1,6 @@
 #!/usr/bin/bash
 # SPDX-FileCopyrightText: 2026 Utaka Mantani
-# SPDX-License-Identifier: BSD-3-clause
+# SPDX-License-Identifier: BSD-3-Clause
 
 ng () {
     echo ${1} 行目のテスト失敗
@@ -15,6 +15,7 @@ out=$(echo "大腿骨" | ./bones_translator)
 [ "${out}" = "femur" ] || ng "$LINENO"
 
 out=$(echo "中手骨" | ./bones_translator)
+[ "${out}" = 0 ] || ng "$LINENO"
 [ "${out}" = "metacarpal" ] || ng "$LINENO"
 
 out=$(printf "大腿骨\n大腿骨\n" | ./bones_translator --count)
