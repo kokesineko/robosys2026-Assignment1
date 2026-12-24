@@ -30,13 +30,21 @@ BONES = {
     "矢状縫合": "sagittal suture",
     "冠状縫合": "coronal suture",
     "椎骨": "vertabra",
+    "頸椎": "cervical vertebrae",
+    "環椎": "atlas",
+    "軸椎": "axis",
+    "胸椎": "thoracic vertebrae",
+    "腰椎": "lumbar vertebrae",
+    "仙椎": "sacrum",
+    "尾椎": "coccyx",
+    "胸骨": "sternum",
+    "肋骨": "rib",
     "鎖骨": "clavicle",
     "上腕骨": "humerus",
     "大腿骨":"femur",
     "中手骨": "metacarpal",
     "手骨": "carpal"
 }
-
 
 args = sys.argv[1:]
 count_mode = False
