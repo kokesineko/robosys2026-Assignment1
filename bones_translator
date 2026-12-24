@@ -13,12 +13,34 @@ BONES = {
     "手骨": "carpal"
 }
 
+
+args = sys.argv[1:]
+count_mode = False
+
+if len(args) == 0:
+    count_mode = False
+elif args == ["--count"]:
+    count_mode = True
+else:
+    print("エラー: 不正な因数です。", file=sys.stderr)
+    sys.exit(1)
+
+
 lines = sys.stdin.read()
 
 sorted_keys = sorted(BONES.keys(), key=len, reverse=True)
 
-for line in lines.splitlines():
-    converted = line
+if count_mode:
+    temp_text = lines
     for ja_name in sorted_keys:
-        converted = converted.replace(ja_name, BONES[ja_name])
-    print(converted)
+        c = temp_text.count(ja_name)
+        if c > 0:
+            print(f"{BONES[ja_name]} {c}")
+            temp_text = temp_text.replace(ja_name, "")
+
+else:
+    for line in lines.splitlines():
+        converted = line
+        for ja_name in sorted_keys:
+            converted = converted.replace(ja_name, BONES[ja_name])
+        print(converted)
