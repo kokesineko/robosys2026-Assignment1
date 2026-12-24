@@ -9,8 +9,8 @@
 
 ## インストールについて
 ```bash
-\\(git clone https://github.com/kokesineko/robosys2026-Assignment1\\)
-\\cd robosys2026-Assignment1
+git clone https://github.com/kokesineko/robosys2026-Assignment1
+cd robosys2026-Assignment1
 ```
 
 ## 使い方
