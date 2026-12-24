@@ -39,7 +39,7 @@ BONES = {
     "尾椎": "coccyx",
     "胸骨": "sternum",
     "肋骨": "rib",
-    "上肢の骨": "upper limb"
+    "上肢の骨": "upper limb",
     "肩甲骨": "shoulder blade",
     "鎖骨": "clavicle",
     "上腕骨": "humerus",
